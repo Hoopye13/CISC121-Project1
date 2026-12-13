@@ -2,7 +2,7 @@
 this is the repository for my final project
 # Wordle at Home
 
-**Demo Video:** [Watch the Video Demo Here](YOUR_VIDEO_LINK_HERE)
+**Demo Video:** [Watch the Video Demo Here](https://youtu.be/K0h3PkV2Vi0)
 
 ## Project Overview
 **Wordle at Home** is a Python desktop recreation of the classic 5-letter word-guessing puzzle game, built using the **Pygame** library. Players have up to six attempts to guess a randomly selected 5-letter word from a local CSV dictionary, receiving instant visual tile feedback after each submitted row:
